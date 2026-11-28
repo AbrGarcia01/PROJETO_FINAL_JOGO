@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Woodbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="sr-only">Woodbot é um jogo de aventura em que você coleta recursos, fabrica peças na bancada e conserta um helicóptero. Controles: setas ou WASD para mover, E para interagir, I para o inventário, Q para trocar de ferramenta, P ou Esc para pausar. Os avisos do jogo são lidos por esta página.</p>
+  <div id="game" role="region" aria-label="Woodbot: área do jogo"></div>
+  <div id="sr-live" class="sr-only" role="status" aria-live="polite"></div>
+  <noscript>Este jogo precisa de JavaScript ativado para funcionar.</noscript>
+  <!-- Phaser local (public/lib, copiado do npm por "npm install"). Se faltar, tenta o CDN. -->
+  <script src="lib/phaser.min.js"></script>
+  <script>window.Phaser || document.write('<script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"><\/script>');</script>
+  <script>if (!window.Phaser) document.getElementById('game').innerHTML = '<p style="color:#fff7e0;font:18px sans-serif;padding:24px">Não foi possível carregar o Phaser. Rode <b>npm install</b> na pasta do jogo ou conecte-se à internet.</p>';</script>
+  <script src="js/core/data.js"></script>
+  <script src="js/core/sprites_data.js"></script>
+  <script src="js/core/mapgen.js"></script>
+  <script src="js/core/settings.js"></script>
+  <script src="js/core/audio.js"></script>
+  <script src="js/core/ui.js"></script>
+  <script src="js/scenes/MenuScene.js"></script>
+  <script src="js/scenes/LoadScene.js"></script>
+  <script src="js/scenes/GameScene.js"></script>
+  <script src="js/game/world.js"></script>
+  <script src="js/game/animals.js"></script>
+  <script src="js/game/hud.js"></script>
+  <script src="js/game/inventory.js"></script>
+  <script src="js/game/crafting.js"></script>
+  <script src="js/game/interaction.js"></script>
+  <script src="js/game/helicopter.js"></script>
+  <script src="js/scenes/WinScene.js"></script>
+  <script src="js/scenes/PauseScene.js"></script>
+  <script src="js/scenes/SettingsScene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

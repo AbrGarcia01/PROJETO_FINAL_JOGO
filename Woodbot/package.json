@@ -1,0 +1,18 @@
+{
+  "name": "woodbot",
+  "version": "0.7.1",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/copy-phaser.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:map": "node scripts/test-mapgen.js"
+  },
+  "dependencies": {
+    "phaser": "3.80.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
