@@ -44,7 +44,7 @@ class MenuScene extends Phaser.Scene {
 
   showMain() {
     const ui = this.openView('main');
-    this.label(ui, 192, 'Conserte o helicóptero e escape da clareira', 24);
+    this.label(ui, 192, 'SEJA BEM-VINDO', 24);
     const robo = this.add.image(200, 470, 'robo_frente_idle').setOrigin(0.5, 1).setScale(1.8);
     ui.add([robo, this.add.image(770, 470, 'helicoptero').setOrigin(0.5, 1)]);
     this.tweens.add({ targets: robo, y: 460, duration: 600, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
